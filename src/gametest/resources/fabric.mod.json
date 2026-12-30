@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "diamond_thrower_test",
+	"version": "1.0.0",
+	"name": "Diamond Thrower Tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"com.diamondthrower.test.DiamondThrowerGameTest"
+		],
+		"fabric-client-gametest": [
+			"com.diamondthrower.test.DiamondThrowerClientGameTest"
+		]
+	}
+}
